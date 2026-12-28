@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Omni Recover Pro</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #13141c;
+      color: #c0caf5;
+      margin: 0;
+      padding: 32px 20px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #1a1b26;
+      border: 1px solid #3b4261;
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { color: #7aa2f7; margin-top: 0; font-size: 28px; }
+    h2 { color: #7dcfff; margin-top: 28px; font-size: 18px; }
+    .meta { color: #a9b1d6; font-size: 13px; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: rgba(158, 206, 106, 0.16);
+      color: #9ece6a;
+      border: 1px solid rgba(158, 206, 106, 0.45);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #24283b;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #9ece6a;
+      font-size: 13px;
+    }
+    a { color: #7aa2f7; }
+    footer { margin-top: 32px; font-size: 12px; color: #a9b1d6; border-top: 1px solid #292e42; padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">100% Offline &bull; Zero INTERNET Permission</div>
+    <h1>Privacy Policy — Omni Recover Pro</h1>
+    <div class="meta">
+      Package ID: <code>com.aoslite.omnirecoverpro</code> &bull; Effective Date: December 29, 2026
+    </div>
+
+    <p>
+      <strong>Omni Recover Pro</strong> is an offline-only Android file recovery, forensic disk-image
+      scanning, and encrypted vault application. It is designed so that your files, metadata,
+      passphrases, and audit reports never leave your device.
+    </p>
+
+    <h2>1. Data Collection &amp; Sharing</h2>
+    <ul>
+      <li><strong>No data collected:</strong> Omni Recover Pro does not collect, transmit, store remotely, or sell any personal data, files, device identifiers, diagnostics, or analytics.</li>
+      <li><strong>No internet access:</strong> The app does <em>not</em> declare the <code>android.permission.INTERNET</code> permission.</li>
+      <li><strong>No third-party ad or tracking SDKs:</strong> No advertising, crash-reporting, or behavioral analytics libraries are included.</li>
+    </ul>
+
+    <h2>2. Android Permissions Used (Strictly On-Device)</h2>
+    <ul>
+      <li><strong>Media Permissions</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code> / legacy <code>READ_EXTERNAL_STORAGE</code>): Used locally to list and restore recoverable media and Android System Trash items.</li>
+      <li><strong>All Files Access</strong> (<code>MANAGE_EXTERNAL_STORAGE</code>, optional): Used only after displaying an in-app Prominent Disclosure and receiving your consent in Android Settings. Required solely for the app's core recovery scan across folders that MediaStore and the Photo Picker cannot access (<code>.Trash</code>, <code>.trashed-*</code>, <code>LOST.DIR</code>, <code>.thumbnails</code>, messaging media caches, and shared storage folders).</li>
+      <li><strong>USB Pendrives &amp; SD Cards (Storage Access Framework):</strong> When you tap <em>Select USB Pendrive / SD Card</em>, Android's system folder picker (<code>OpenDocumentTree</code>) grants strictly read-only scanning access to the specific drive or folder you choose (for <code>.Trash</code>, Windows <code>$RECYCLE.BIN</code>, <code>LOST.DIR</code>, <code>FOUND.000</code>, and hidden caches). The app never modifies or writes back to the selected drive.</li>
+      <li><strong>Device Credential Prompt</strong> (optional): If you enable Vault lock, Android's native PIN/pattern/biometric dialog protects access to your local encrypted vault listing. The app never sees or stores your biometric data or screen-lock PIN.</li>
+      <li><strong>Optional Root Mode</strong> (disabled by default): On devices already rooted by the user (Magisk / KernelSU / APatch), the user may explicitly request read-only <code>su</code> access solely to scan raw SD/USB block devices and local app caches.</li>
+    </ul>
+
+    <h2>3. Local Storage, Encryption &amp; Deletion</h2>
+    <ul>
+      <li>Recovered files and SHA-256 verification manifests are saved locally under <code>Documents/OmniRecoverPro/</code>.</li>
+      <li>Files locked in the <strong>Private Vault</strong> are encrypted strictly on-device using streaming <strong>AES-256-GCM</strong> with 210,000-iteration PBKDF2-SHA256 inside private app storage. Your passphrase is never stored or transmitted.</li>
+      <li>Cloud auto-backup is disabled (<code>android:allowBackup="false"</code>) so encrypted vault data is not silently copied to external backups.</li>
+      <li>You can delete recovered files from <code>Documents/OmniRecoverPro/</code>, delete individual vault items inside the app, or uninstall Omni Recover Pro at any time to permanently erase all private app data.</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Because Omni Recover Pro operates entirely offline and collects zero personal information,
+      it does not knowingly collect data from anyone, including children under 13.
+    </p>
+
+    <h2>5. Changes &amp; Contact</h2>
+    <p>
+      If this policy changes in a future update, the revised version will be posted at this URL
+      with an updated effective date. For privacy questions, contact the developer at:
+      <a href="mailto:georgesojan99@gmail.com">georgesojan99@gmail.com</a>
+    </p>
+
+    <footer>
+      Omni Recover Pro &bull; Offline Android File Recovery &amp; AES-256-GCM Vault
+    </footer>
+  </main>
+</body>
+</html>
